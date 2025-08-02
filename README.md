@@ -46,3 +46,10 @@
    - Kotlinx.Serialization
    - Hilt
    - KSP
+
+## Скринкаст
+
+
+https://github.com/user-attachments/assets/c433e8af-daee-41c4-aeb4-35220dbaaf36
+
+
